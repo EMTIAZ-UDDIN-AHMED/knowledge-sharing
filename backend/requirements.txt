@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+langchain
+langgraph
+prometheus-fastapi-instrumentator
+python-json-logger
